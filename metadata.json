@@ -1,0 +1,5 @@
+{
+  "name": "Political Compass & Bias Analyst",
+  "description": "A sophisticated tool that uses AI to generate balanced political questions and analyze your responses to determine your position on the political spectrum (Economic and Social axes).",
+  "requestFramePermissions": []
+}
